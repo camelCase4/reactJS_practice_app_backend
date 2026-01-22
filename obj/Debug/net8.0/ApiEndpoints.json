@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "WebApplication1.Controllers.MovieController",
+    "Method": "DeleteMovies",
+    "RelativePath": "api/movie/deleteMovies",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "movieIds",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication1.Controllers.MovieController",
+    "Method": "GetMovies",
+    "RelativePath": "api/movie/getMovies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication1.Controllers.MovieController",
+    "Method": "SaveMovies",
+    "RelativePath": "api/movie/saveMovies",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "movie",
+        "Type": "MovieAPI.Models.MovieDatabase",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
