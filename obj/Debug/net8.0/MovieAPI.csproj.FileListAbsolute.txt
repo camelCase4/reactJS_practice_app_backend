@@ -80,3 +80,4 @@ D:\sering_docs\MovieJokeApp\WebApplication1\obj\Debug\net8.0\refint\MovieAPI.dll
 D:\sering_docs\MovieJokeApp\WebApplication1\obj\Debug\net8.0\MovieAPI.pdb
 D:\sering_docs\MovieJokeApp\WebApplication1\obj\Debug\net8.0\MovieAPI.genruntimeconfig.cache
 D:\sering_docs\MovieJokeApp\WebApplication1\obj\Debug\net8.0\ref\MovieAPI.dll
+D:\sering_docs\MovieJokeApp\WebApplication1\obj\Debug\net8.0\MovieAPI.sourcelink.json

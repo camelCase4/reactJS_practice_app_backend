@@ -49,5 +49,13 @@ namespace WebApplication1.Controllers
             _movieService.DeleteMovie(movieIds);
             return Ok(new { message = "Movie deleted successfully" });
         }
+
+        [HttpPut("updateMovies")]
+
+        public IActionResult UpdateMovies([FromBody] MovieDatabase movie)
+        {
+            _movieService.UpdateMovie(movie);
+            return Ok(new { message = "Movie updated successfully" });
+        }
     }
 }

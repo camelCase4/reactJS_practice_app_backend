@@ -95,5 +95,26 @@ namespace MovieAPI.Models
             }
         }
 
+        public void UpdateMovie(MovieDatabase movie)
+        {
+            using (var connection = new SqlConnection(_connectionString))
+            {
+                connection.Open();
+                    using (var cmd = new SqlCommand("updateMovieDetails", connection))
+                    {
+                        cmd.CommandType = CommandType.StoredProcedure;
+
+                        cmd.Parameters.AddWithValue("@movieID", movie.MovieID);
+                        cmd.Parameters.AddWithValue("@movieName", movie.MovieName);
+                        cmd.Parameters.AddWithValue("@starScore", movie.StarScore);
+                        cmd.Parameters.AddWithValue("@imgURL", movie.MoviePoster);
+                        cmd.Parameters.AddWithValue("@movieDesc", movie.MovieDescription);
+
+                        cmd.ExecuteNonQuery();
+                    }
+
+            }
+        }
+
     }
 }

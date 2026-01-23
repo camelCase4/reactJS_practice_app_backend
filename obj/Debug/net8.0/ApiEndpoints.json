@@ -40,5 +40,21 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication1.Controllers.MovieController",
+    "Method": "UpdateMovies",
+    "RelativePath": "api/movie/updateMovies",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "movie",
+        "Type": "MovieAPI.Models.MovieDatabase",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   }
 ]
